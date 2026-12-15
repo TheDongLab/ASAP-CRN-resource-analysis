@@ -10,7 +10,7 @@ Code availability for panels contributed by collaborating groups is being coordi
 
 ## Analysis overview
 
-The analysis used a merged expression object containing 7,550,765 nuclei and 36,601 genes. Sample and nucleus QC retained 3,569,217 nuclei.
+The ASAP CRN analysis team provided the merged expression object containing 7,550,765 nuclei and 36,601 genes. Subsequent sample and nucleus QC retained 3,569,217 nuclei.
 
 The workflow includes metadata harmonization, normalization, Seurat leverage-score sketching, scVI integration, clustering, projection to the full retained population, marker detection and curated annotation. Dopaminergic neuron and microglia subsets were subsequently reclustered and annotated.
 
