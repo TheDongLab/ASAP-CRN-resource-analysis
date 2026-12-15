@@ -14,6 +14,8 @@ The ASAP CRN analysis team provided the merged expression object containing 7,55
 
 The workflow includes metadata harmonization, normalization, Seurat leverage-score sketching, scVI integration, clustering, projection to the full retained population, marker detection and curated annotation. Dopaminergic neuron and microglia subsets were subsequently reclustered and annotated.
 
+Updates to cell-type annotations and further subclustering analyses will be documented in this repository as they become available.
+
 ## Repository contents
 
 | File | Description |
