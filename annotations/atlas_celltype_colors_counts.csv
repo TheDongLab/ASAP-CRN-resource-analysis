@@ -1,0 +1,36 @@
+"celltype","color","nuclei"
+"Amygdala Excitatory","#F8766D",6726
+"Astrocytes ADGRV1","#F17E4F",201125
+"Astrocytes reactive","#E88523",7904
+"Astrocytes RFX4","#DE8C00",80351
+"Astrocytes TNC","#D29300",38011
+"Choroid Plexus","#C49A00",1261
+"Committed OPCs","#B4A000",1761
+"DA Neurons","#A3A500",49921
+"Endothelial","#8EAB00",31896
+"Ependymal","#75AF00",1711
+"Excitatory Neurons DeepLayer","#53B400",261365
+"Excitatory Neurons DeepLayer CT","#00B70C",54193
+"Excitatory Neurons NearProjecting","#00BB45",19905
+"Excitatory Neurons UpperLayer","#00BD64",635853
+"Fibroblasts","#00BF7D",10156
+"Hippocampal DG","#00C094",9385
+"Hippocampal Neurons","#00C1A8",11234
+"Interneurons CGE","#00C0BB",31667
+"Interneurons CGE RELN","#00BECD",35882
+"Interneurons CGE SP8","#00BBDD",20890
+"Interneurons CGE VIP","#00B6EB",81350
+"Interneurons LAMP5","#00B0F6",22161
+"Interneurons MGE","#00A8FF",149935
+"Low Quality Neurons","#4B9FFF",753914
+"Macrophages","#8195FF",953
+"Medium Spiny Neurons","#A58AFF",29338
+"Microglia","#C17FFF",123875
+"Midbrain Inhibitory OTX2","#D774FD",6634
+"Midbrain Inhibitory TFAP2B","#E76BF3",380
+"Neurons Unclassified","#F365E6",8847
+"Oligodendrocytes","#FB61D7",630621
+"OPCs","#FF61C5",133334
+"Pericytes","#FF64B2",58280
+"T Cells","#FF699D",9420
+"Unresolved Glia","#FD6F86",48978
